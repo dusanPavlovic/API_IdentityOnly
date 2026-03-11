@@ -1,0 +1,6 @@
+@ParasitAPI_HostAddress = http://localhost:5221
+
+GET {{ParasitAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
